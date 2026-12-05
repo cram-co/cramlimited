@@ -1,4 +1,4 @@
-role-radar collector run: 2026-12-04T14:29:18.334955+00:00
+role-radar collector run: 2026-12-05T15:19:39.281453+00:00
 ============================================================
 
       ashby WA.Technology: HTTP 404
@@ -30,7 +30,7 @@ AGS: 0 roles (jobvite)
 Booming Games: 0 roles (join)
       pawatalent careers.pawatech.com: 200 but not JSON
 PawaTech: 0 roles (pawatalent)
-      pinpoint careers.dazn.com: 0 matched 'dazn bet', 54 others skipped
+      pinpoint careers.dazn.com: 0 matched 'dazn bet', 57 others skipped
 DAZN Bet: 0 roles (pinpoint)
       recruitee highroller: HTTP 404
 High Roller Technologies: 0 roles (recruitee)
@@ -82,6 +82,9 @@ Flutter Group (corporate): 0 roles (workday)
       workday flutterbe/FlutterInt_External: cxs 'flutterint_external' -> HTTP 429
       workday flutterbe/FlutterInt_External: cxs 'FlutterInt_External' -> HTTP 429
 Flutter International (PokerStars, Betfair Int, Adjarabet): 0 roles (workday)
+      workday flutterbe/FlutterUKI_External: cxs 'flutterbe' -> HTTP 429
+      workday flutterbe/FlutterUKI_External: cxs 'flutteruki_external' -> HTTP 429
+      workday flutterbe/FlutterUKI_External: cxs 'FlutterUKI_External' -> HTTP 429
 Flutter UK & Ireland (Sky Bet, Paddy Power, Betfair, tombola): 0 roles (workday)
       workday myhcm/jumpman: cxs 'myhcm' -> HTTP 429
       workday myhcm/jumpman: cxs 'jumpman' -> HTTP 429
@@ -101,16 +104,13 @@ MERKUR Casino UK: 0 roles (workday)
 OLG: 0 roles (workday)
       workday sglottery/ScientificGamesExternalCareers: cxs 'sglottery' -> HTTP 429
       workday sglottery/ScientificGamesExternalCareers: cxs 'scientificgamesexternalcareers' -> HTTP 429
-      workday sglottery/ScientificGamesExternalCareers: cxs 'ScientificGamesExternalCareers' -> HTTP 429
-SCIENTIFIC GAMES: 0 roles (workday)
+      workday sglottery/ScientificGamesExternalCareers: cxs 'ScientificGamesExternalCareers' -> HTTP 422
+      workday sglottery/ScientificGamesExternalCareers: 40 roles (exact multiple of the page size — check it isn't truncated)
+SCIENTIFIC GAMES: 40 roles (workday)
       workday sisal/sisalcorp: cxs 'sisal' -> HTTP 429
       workday sisal/sisalcorp: cxs 'sisalcorp' -> HTTP 429
       workday sisal/sisalcorp: cxs 'sisalcorp' -> HTTP 429
 Sisal: 0 roles (workday)
-      workday myhcm/Betway: cxs 'myhcm' -> HTTP 429
-      workday myhcm/Betway: cxs 'betway' -> HTTP 429
-      workday myhcm/Betway: cxs 'Betway' -> HTTP 429
-Super Group (Betway, Jackpot City, Spin): 47 roles (workday)
 3 Oaks Gaming: 2 roles (workable)
 Alea: 3 roles (teamtailor)
 Allwyn UK: 13 roles (workable)
@@ -126,32 +126,32 @@ Amusnet: 14 roles (sfcsb)
 ARB Interactive: 5 roles (ashby)
       jobvite pragmaticplay: 111 roles across 2 listings
 ARRISE: 111 roles (jobvite)
-B2Spin Limited: 20 roles (ashby)
-B2Tech: 13 roles (teamtailor)
-bet365: 64 roles (smartrecruiters)
+B2Spin Limited: 19 roles (ashby)
+B2Tech: 15 roles (teamtailor)
+bet365: 63 roles (smartrecruiters)
 Betclic (Banijay Gaming): 63 roles (breezy)
       talos 38ed147c: 1 roles
 Betfred: 1 roles (talos)
 BetMakers Technology Group: 3 roles (rippling)
       workday betmgminc/BetMGM: cxs 'betmgminc' -> HTTP 429
       workday betmgminc/BetMGM: cxs 'betmgm' -> HTTP 429
-      workday betmgminc/BetMGM: cxs 'BetMGM' -> HTTP 422
-BetMGM: 50 roles (workday)
+      workday betmgminc/BetMGM: cxs 'BetMGM' -> HTTP 429
+BetMGM: 0 roles (workday)
 betr: 9 roles (lever)
-Betsson Group: 66 roles (greenhouse)
+Betsson Group: 67 roles (greenhouse)
 Betstarters: 3 roles (bamboohr)
 Betty: 23 roles (greenhouse)
 BetVictor (BVGroup): 5 roles (hibob)
 BetWarrior: 6 roles (bamboohr)
-Boyd Gaming: 798 roles (smartrecruiters)
+Boyd Gaming: 800 roles (smartrecruiters)
 BoyleSports: 21 roles (teamtailor)
 Bragg Gaming: 6 roles (workday)
-      sfcsb careers.brightstarlottery.com: board reports 103 jobs
+      sfcsb careers.brightstarlottery.com: board reports 101 jobs
       sfcsb careers.brightstarlottery.com: table columns not matched, using link parse (25/25 locations recovered from urls)
-      sfcsb careers.brightstarlottery.com: 103 roles
-Brightstar Lottery: 103 roles (sfcsb)
+      sfcsb careers.brightstarlottery.com: 101 roles
+Brightstar Lottery: 101 roles (sfcsb)
 Bullfinch Recruitment: 39 roles (breezy)
-Caesars Entertainment: 1260 roles (oracle)
+Caesars Entertainment: 1264 roles (oracle)
 Caliente: 1 roles (bamboohr)
 CoinPoker: 9 roles (teamtailor)
 ComeOn Group: 9 roles (workable)
@@ -165,12 +165,12 @@ Digitain: 74 roles (bamboohr)
 DraftKings: 0 roles (workday)
 Easygo: 20 roles (greenhouse)
 Eeze: 7 roles (teamtailor)
-Entain: 272 roles (smartrecruiters)
+Entain: 285 roles (smartrecruiters)
 EveryMatrix: 21 roles (teamtailor)
 evoke plc: 1 roles (bamboohr)
-Evolution: 285 roles (smartrecruiters)
+Evolution: 286 roles (smartrecruiters)
 Evoplay: 3 roles (greenhouse)
-Fanatics Betting & Gaming: 110 roles (greenhouse)
+Fanatics Betting & Gaming: 109 roles (greenhouse)
 FanDuel: 108 roles (greenhouse)
 FIRST.bet: 6 roles (bamboohr)
 Gamdom: 5 roles (teamtailor)
@@ -178,22 +178,22 @@ Gaming Innovation Group: 17 roles (pinpoint)
 Genius Sports: 31 roles (greenhouse)
 Gentoo Media (ex-GiG): 5 roles (teamtailor)
 Hacksaw Gaming: 16 roles (bamboohr)
-Hard Rock Digital: 45 roles (recruitee)
+Hard Rock Digital: 43 roles (recruitee)
 High 5 Games: 14 roles (bamboohr)
 iBet Group: 2 roles (bamboohr)
 iGamingHunt: 8 roles (ashby)
-      sfcsb jobs.igt.com: board reports 141 jobs
-      sfcsb jobs.igt.com: 141 roles
-IGT: 141 roles (sfcsb)
+      sfcsb jobs.igt.com: board reports 142 jobs
+      sfcsb jobs.igt.com: 142 roles
+IGT: 142 roles (sfcsb)
 Intralot: 41 roles (recruitee)
 iTalent PLUS: 21 roles (teamtailor)
 Jackpot.com: 4 roles (greenhouse)
 Kalshi: 28 roles (greenhouse)
 Kerma Games: 7 roles (greenhouse)
-Kindred Group: 5 roles (ashby)
+Kindred Group: 3 roles (ashby)
 KingMakers: 2 roles (workable)
 LCKY Group (ex-Glitnor): 6 roles (teamtailor)
-LeoVegas Group: 52 roles (ashby)
+LeoVegas Group: 51 roles (ashby)
       workday lnw/LightWonderExternalCareers: cxs 'lnw' -> HTTP 429
       workday lnw/LightWonderExternalCareers: cxs 'lightwonderexternalcareers' -> HTTP 429
       workday lnw/LightWonderExternalCareers: cxs 'LightWonderExternalCareers' -> HTTP 429
@@ -210,7 +210,7 @@ MrQ: 6 roles (teamtailor)
 Neds: 2 roles (workable)
 Novibet: 5 roles (workable)
 Novig: 11 roles (ashby)
-Oddin.gg: 28 roles (lever)
+Oddin.gg: 29 roles (lever)
       csod olympic: 30 roles
 OlyBet Group: 30 roles (csod)
 OpenBet: 7 roles (workable)
@@ -223,28 +223,32 @@ PENN Interactive: 23 roles (greenhouse)
 Pinnacle: 9 roles (orangehrm)
 Playnetic: 8 roles (teamtailor)
 Playson: 22 roles (ashby)
-Playtech: 100 roles (smartrecruiters)
+Playtech: 101 roles (smartrecruiters)
 Polymarket: 29 roles (ashby)
 Pragmatic Play: 4 roles (teamtailor)
 PressEnter Group: 2 roles (bamboohr)
-PrizePicks: 29 roles (greenhouse)
+PrizePicks: 25 roles (greenhouse)
 Push Gaming: 10 roles (teamtailor)
 Racing Post / Spotlight Sports: 13 roles (workable)
 Relax Gaming: 5 roles (teamtailor)
 Rhino Entertainment: 6 roles (workable)
 RubyPlay: 7 roles (pinpoint)
-Rush Street Interactive: 21 roles (greenhouse)
+Rush Street Interactive: 22 roles (greenhouse)
 Silverspin: 3 roles (teamtailor)
 SkillOnNet: 21 roles (teamtailor)
 Soft2Bet: 31 roles (greenhouse)
 SoftSwiss: 21 roles (teamtailor)
-Sportradar: 106 roles (smartrecruiters)
-SportyBet / Sporty Group: 33 roles (greenhouse)
+Sportradar: 107 roles (smartrecruiters)
+SportyBet / Sporty Group: 31 roles (greenhouse)
       hurma spribe: board reports 6 vacancies
       hurma spribe: 6 roles
 SPRIBE: 6 roles (hurma)
 Stake (Easygo): 6 roles (breezy)
 Stats Perform: 10 roles (teamtailor)
+      workday myhcm/Betway: cxs 'myhcm' -> HTTP 429
+      workday myhcm/Betway: cxs 'betway' -> HTTP 429
+      workday myhcm/Betway: cxs 'Betway' -> HTTP 429
+Super Group (Betway, Jackpot City, Spin): 0 roles (workday)
 Talentgrator: 12 roles (workable)
 The Lottery Corporation: 9 roles (oracle)
 The Multiple Group: 1 roles (bamboohr)
@@ -256,7 +260,7 @@ The Rank Group plc: 176 roles (dayforce)
 Tipico: 183 roles (smartrecruiters)
       talos f08b3d92: 1 roles
 UK Tote Group: 1 roles (talos)
-Veikkaus (incl. Fennica Gaming): 7 roles (oracle)
+Veikkaus (incl. Fennica Gaming): 5 roles (oracle)
 VGW: 1 roles (greenhouse)
 Videoslots: 13 roles (bamboohr)
 White Hat Gaming: 2 roles (rippling)
@@ -412,15 +416,14 @@ TalentBet: 35 roles (agency board)
       json-ld https://igamingrecruitment.io/jobs/people-office-coordinator/: 1 JobPosting blocks  <-- USABLE
    iGaming Recruitment: sitemap + JSON-LD -> 31
 iGaming Recruitment: 31 roles (agency board)
-      sitemap https://www.blip.pt: 7 job URLs
+      sitemap https://www.blip.pt: 6 job URLs
       json-ld https://www.blip.pt/jobs/jr141967/senior-database-administrator/: 1 JobPosting blocks  <-- USABLE
       json-ld https://www.blip.pt/jobs/jr140943/senior-database-engineer/: 1 JobPosting blocks  <-- USABLE
       json-ld https://www.blip.pt/jobs/jr139409/backend-developer-java/: 1 JobPosting blocks  <-- USABLE
       json-ld https://www.blip.pt/jobs/jr142414/senior-people-business-partner/: 1 JobPosting blocks  <-- USABLE
-      json-ld https://www.blip.pt/jobs/jr142700/software-engineer-frontend/: 1 JobPosting blocks  <-- USABLE
       json-ld https://www.blip.pt/jobs/5903/senior-backend-developer-java/: 1 JobPosting blocks  <-- USABLE
-   Blip.pt: sitemap + JSON-LD -> 6
-Blip.pt: 6 roles (agency board)
+   Blip.pt: sitemap + JSON-LD -> 5
+Blip.pt: 5 roles (agency board)
       sitemap https://l1.com: 1 job URLs
       Legend: 14 script bundle(s) referenced, checking 6
       Legend: API-looking URLs in bundle:
@@ -505,11 +508,11 @@ Sportingtech: 0 roles (agency board)  <-- CHECK: returned nothing
          https://careers.nuxgame.com/api/private/v3/leave_requests
          https://careers.nuxgame.com/api/private/v3/leave_requests/breakdown
          https://careers.nuxgame.com/api/private/v3/polls
-   NuxGame: link + .tw-text-neutral-dark-80 -> 7 roles (0 with a location)
+   NuxGame: link + .tw-text-neutral-dark-80 -> 8 roles (0 with a location)
       NuxGame https://careers.nuxgame.com/vacancies: HTTP 404
       NuxGame https://careers.nuxgame.com/careers: HTTP 404
-   NuxGame: link parse -> 7
-NuxGame: 7 roles (agency board)
+   NuxGame: link parse -> 8
+NuxGame: 8 roles (agency board)
       NSUS Group: 5 script bundle(s) referenced, checking 4
       NSUS Group: API-looking URLs in bundle:
          https://www.youtube.com/iframe_api
@@ -523,9 +526,8 @@ NSUS Group: 3 roles (agency board)
 SkyCity Entertainment Group: 29 roles (agency board)
       json-ld https://careers.star.com.au/en/search: HTTP 404
       json-ld https://careers.star.com.au/en: HTTP 404
-      The Star Entertainment Group: 2 script bundle(s) referenced, checking 4
-      The Star Entertainment Group: no API URLs found in bundle
-      The Star Entertainment Group https://careers.star.com.au/en/search: HTTP 404
+      The Star Entertainment Group: shell HTTP 202
+      The Star Entertainment Group https://careers.star.com.au/en/search: HTTP 202
       The Star Entertainment Group https://careers.star.com.au/en: HTTP 404
       The Star Entertainment Group https://careers.star.com.au/: HTTP 202
 The Star Entertainment Group: 0 roles (agency board)  <-- CHECK: returned nothing
@@ -630,7 +632,7 @@ EvenBet Gaming: 7 roles (agency board)
 Nolimit City®: 44 roles (agency board)
       json-ld https://arrise.com/jobs: HTTP 404
       json-ld https://arrise.com/en/careers: HTTP 404
-      sitemap https://arrise.com: 126 job URLs
+      sitemap https://arrise.com: 131 job URLs
       json-ld https://arrise.com/job/job-senior-ui-ux-designer-5475/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-ui-ux-designer-5491/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-country-manager-nordics-5452/: 1 JobPosting blocks  <-- USABLE
@@ -674,8 +676,8 @@ Apercon: 30 roles (agency board)
       Allwyn: shell HTTP 404
       Allwyn https://www.allwyn.co.uk/job-board: 200, 55738 bytes, 0 '/allwyn/' refs
          link shapes present: /686b4b6563b5a93062da3264/* x4, /about x3, /reporting x3, /careers x3, /npm/* x2, /governance x2, /how-we-operate x2, /social-value x2, /participant-protection x2, /contact x2, /career-benefits x2, /lenis@1.3.4/* x1
-   Allwyn: link parse -> 12
-Allwyn: 12 roles (agency board)
+   Allwyn: link parse -> 15
+Allwyn: 15 roles (agency board)
 Tabcorp: 17 roles (agency board)
 Sportsbet: 4 roles (agency board)
       Pentasia: stripped a trailing reference from 1 title(s)
@@ -683,27 +685,29 @@ Pentasia: 58 roles (agency board)
       BettingJobs https://www.bettingjobs.com/operations-payment/: HTTP 404
    BettingJobs: sector pages -> 99 roles
 BettingJobs: 99 roles (agency board)
-   Van Kaizen: /roles paged with page -> 84
-   Van Kaizen: public API /roles -> 84 roles
+   Van Kaizen: /roles paged with page -> 85
+   Van Kaizen: public API /roles -> 85 roles
       Van Kaizen: stripped a trailing reference from 1 title(s)
-Van Kaizen: 84 roles (agency board)
+Van Kaizen: 85 roles (agency board)
 
-titles cleaned: 342 trailing references stripped, 29 locations taken from the title
+titles cleaned: 343 trailing references stripped, 29 locations taken from the title
+   carried forward 47 roles for Super Group (Betway, Jackpot City, Spin) (unreachable this run)
+   carried forward 50 roles for BetMGM (unreachable this run)
    carried forward 20 roles for Light & Wonder (unreachable this run)
    carried forward 20 roles for DraftKings (unreachable this run)
 
-carried 40 roles forward from the previous feed
+carried 137 roles forward from the previous feed
 
-first_seen: 472 roles new since the last run, 5769 carried an existing date
+first_seen: 223 roles new since the last run, 6072 carried an existing date
 
-dropped 40 postings older than 2 years
+dropped 44 postings older than 2 years
 
 dropped 7 physical racing roles (stable, yard, raceday, track)
 
-companies.csv refreshed: 154 returning, 75 not
+companies.csv refreshed: 155 returning, 74 not
 
-Feed written: 6194 jobs
+Feed written: 6244 jobs
 Unresolved companies (0): 
 
 ============================================================
-ended 2026-12-04T14:44:05.654681+00:00
+ended 2026-12-05T15:32:52.133909+00:00
