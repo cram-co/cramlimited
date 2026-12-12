@@ -63,13 +63,16 @@ Sportserve,Supplier - Platform,no,0,wordpress board found but empty,detect,wordp
 Stakelogic,Supplier - Content,no,0,wordpress board found but empty,detect,wordpress:stakelogic.com|career,WordPress. 6 roles listed at /career/. WordPress rows are a lottery: drop if it returns 0,digital
 betPawa,Operator - Africa,no,0,workable board found but empty,detect,workable:betpawa,Workable - no openings at time of setup,digital
 Aristocrat Interactive,Supplier - Content,no,0,workday board found but empty,detect,https://aristocrat.wd3.myworkdayjobs.com/en-GB/AristocratExternalCareersSite,"Aristocrat group Workday tenant - may include land-based slot roles, watch the mix",digital
+BetMGM,Operator - Tier 1,no,0,workday board found but empty,detect,https://betmgminc.wd5.myworkdayjobs.com/en-US/BetMGM,Entain/MGM JV,digital
 Betway Africa,Operator - Africa,no,0,workday board found but empty,detect,https://myhcm.wd3.myworkdayjobs.com/Betway_Africa,Super Group; own Workday tenant,digital
 DigiOutsource,Operator,no,0,workday board found but empty,detect,https://myhcm.wd3.myworkdayjobs.com/digioutsource,Super Group tech arm; own Workday tenant on myhcm,digital
+DraftKings,Operator - Tier 1,no,0,workday board found but empty,greenhouse (likely),https://draftkings.wd1.myworkdayjobs.com/DraftKings,,digital
 FDJ United,Operator - Tier 1,no,0,workday board found but empty,detect,https://groupefdj.wd103.myworkdayjobs.com/FDJ-UNITED,Workday tenant; some legacy roles still sit on the Kindred stack,digital
 "Flutter UK & Ireland (Sky Bet, Paddy Power, Betfair, tombola)",Operator - Tier 1,no,0,workday board found but empty,workday (likely),https://flutterbe.wd3.myworkdayjobs.com/FlutterUKI_External,Workday tenant covering the group brands. Flutter brand,digital
 Jumpman Gaming,Operator,no,0,workday board found but empty,detect,https://myhcm.wd3.myworkdayjobs.com/jumpman,Workday pin in place. No open roles at time of check - re-test,digital
 Lottomatica,Operator - Tier 1,no,0,workday board found but empty,detect,https://lottomaticagroup.wd103.myworkdayjobs.com/en-US/LottomaticaCareers,Workday tenant,digital
 MERKUR Casino UK,Operator,no,0,workday board found but empty,detect,https://merkurcasinouk.wd103.myworkdayjobs.com/MCEC,"Workday. All land-based slots/arcade roles - kept so an online role would surface, the retail exclusion hides the rest. NOTE: never resolve MERKUR by slug, an earlier probe matched an Austrian insurer",land-based
+OLG,Lottery,no,0,workday board found but empty,detect,https://olg.wd3.myworkdayjobs.com/en-US/Careers,Workday. Ontario lottery and gaming,digital
 Sisal,Operator - Tier 1,no,0,workday board found but empty,detect,https://sisal.wd3.myworkdayjobs.com/sisalcorp,"Workday, CONFIRMED WORKING - cxs/sisal/sisalcorp returns HTTP 200 with 0 results, ie a valid board that is currently empty. The 422s in the log are fallback probes, not the failure. Italy, Morocco, Turkey",digital
 "Super Group (Betway, Jackpot City, Spin)",Operator - Tier 1,no,0,workday board found but empty,detect,https://myhcm.wd3.myworkdayjobs.com/Betway,Super Group / Betway Workday tenant (myhcm),digital
 3 Oaks Gaming,Supplier - Content,yes,2,producing,detect,workable:3-oaks-gaming,Workable. No roles open at time of pinning - worth re-testing,digital
@@ -77,7 +80,7 @@ Alea,Operator,yes,3,producing,detect,,From LinkedIn follows,digital
 Allwyn,Lottery,yes,18,producing,detect,skip,"Recruitis scraper returns only 1 role - scraper needs work, not excluded",digital
 Allwyn UK,Lottery,yes,20,producing,detect,workable:allwynuk,"National Lottery Fourth Licence operator. Separate entity from the Allwyn parent row, which uses the Recruitis scraper",digital
 Altenar,Supplier - Sportsbook,yes,9,producing,detect,,,digital
-Amusnet,Supplier - Content,yes,14,producing,detect,"sfcsb:jobs.amusnet.com|/Interactive,","SuccessFactors CAREER SITE BUILDER at jobs.amusnet.com. TWO CSB brands on one tenant - /Interactive and the default - hence the trailing comma in the token, which reads both. ~28 roles. Sofia-based, 1,300+ staff",digital
+Amusnet,Supplier - Content,yes,16,producing,detect,"sfcsb:jobs.amusnet.com|/Interactive,","SuccessFactors CAREER SITE BUILDER at jobs.amusnet.com. TWO CSB brands on one tenant - /Interactive and the default - hence the trailing comma in the token, which reads both. ~28 roles. Sofia-based, 1,300+ staff",digital
 Apercon,Recruitment agency,yes,30,producing,detect,skip,WP REST API is closed (all 10 post types empty) - handled by scrape_custom with paginated listing URLs,digital
 ARB Interactive,Operator,yes,5,producing,detect,,From LinkedIn follows,digital
 ARRISE,Operator,yes,106,producing,detect,jobvite:pragmaticplay,"Jobvite at jobs.jobvite.com/pragmaticplay/jobs - the board is titled ""ARRISE Careers"". Separate from the Pragmatic Play row, which is on Teamtailor",digital
@@ -89,21 +92,20 @@ bet9ja,Operator - Africa,yes,9,producing,detect,skip,"Own board at bet9jacareers
 Betclic (Banijay Gaming),Operator - France,yes,66,producing,detect,breezy:betclic-group,"Breezy HR at betclic-group.breezy.hr, embedded in the ""Our job offers"" section of betclicgroup.com/en/people. An earlier Breezy probe failed because it guessed the slug ""betclic"" - the real one is betclic-group. 1,600 employees, 700 in tech",digital
 Betfred,Operator,yes,1,producing,detect,talos:38ed147c-1c26-44e9-a4f9-b3fca4d8f7f2|betfredgroup.talosats-careers.com,"Talos360, same platform as UK Tote",digital
 BetMakers Technology Group,Sports/Prediction,yes,1,producing,detect,rippling:betmakers,Rippling ATS,digital
-BetMGM,Operator - Tier 1,yes,27,producing,detect,https://betmgminc.wd5.myworkdayjobs.com/en-US/BetMGM,Entain/MGM JV,digital
 betr,Operator,yes,7,producing,detect,,From LinkedIn follows,digital
 Betsson Group,Operator - Tier 1,yes,70,producing,teamtailor (likely),,,digital
 Betstarters,Supplier - Platform,yes,3,producing,detect,bamboohr:betstarters,BambooHR,digital
-BettingJobs,Recruitment agency,yes,94,producing,detect,skip,bespoke scraper in collector.py,digital
+BettingJobs,Recruitment agency,yes,88,producing,detect,skip,bespoke scraper in collector.py,digital
 Betty,Operator,yes,29,producing,detect,greenhouse:bettyjobboard,"Greenhouse; token is bettyjobboard, not betty",digital
 BetVictor (BVGroup),Operator,yes,4,producing,detect,hibob:bvgroup,"HiBob. NOTE subdomain is bvgroup, NOT bvg - bvg exists but is empty",digital
 BetWarrior,Operator,yes,5,producing,detect,bamboohr:betwarrior,BambooHR at betwarrior.bamboohr.com; from LinkedIn follows,digital
 Blip.pt,Supplier - Platform,yes,5,producing,detect,skip,Flutter's Porto engineering hub; own board at blip.pt/jobs/ (greenhouse:blip is a different company),digital
-Boyd Gaming,Operator - US,yes,783,producing,detect,smartrecruiters:BoydGaming,SmartRecruiters. Token is case-sensitive. 28 US casino properties plus Boyd Interactive,land-based
+Boyd Gaming,Operator - US,yes,786,producing,detect,smartrecruiters:BoydGaming,SmartRecruiters. Token is case-sensitive. 28 US casino properties plus Boyd Interactive,land-based
 BoyleSports,Operator,yes,21,producing,detect,teamtailor:careers.boylesports.com,Teamtailor on custom domain. Retail estate in UK and Ireland,land-based
 Bragg Gaming,Supplier,yes,6,producing,detect,https://bragggaming.wd107.myworkdayjobs.com/External,Workday tenant,digital
 Brightstar Lottery,Lottery,yes,102,producing,detect,sfcsb:careers.brightstarlottery.com,"SuccessFactors CAREER SITE BUILDER at careers.brightstarlottery.com/search/ - ~113 roles. List layout rather than a table, so titles and links come through but locations may not. NOT the legacy DWR route",digital
 Bullfinch Recruitment,Recruitment agency,yes,44,producing,breezy,,Breezy board; IOM/Gib/Malta/Cyprus focus,digital
-Caesars Entertainment,Operator - US,yes,1242,producing,detect,oracle:edmn.fa.us2.oraclecloud.com|CX_1,"Oracle HCM. NOTE this is the WHOLE GROUP board, not their digital arm — ~1,400 roles, mostly property. Marked land-based for that reason. If Caesars Digital ever exposes its own board it should get a separate row, the way Aristocrat Interactive and Greentube do. Until then the digital override is what surfaces their ~50 genuinely digital roles",land-based
+Caesars Entertainment,Operator - US,yes,1244,producing,detect,oracle:edmn.fa.us2.oraclecloud.com|CX_1,"Oracle HCM. NOTE this is the WHOLE GROUP board, not their digital arm — ~1,400 roles, mostly property. Marked land-based for that reason. If Caesars Digital ever exposes its own board it should get a separate row, the way Aristocrat Interactive and Greentube do. Until then the digital override is what surfaces their ~50 genuinely digital roles",land-based
 Caliente,Operator - Mexico,yes,1,producing,detect,,,digital
 Casumo,Operator,yes,2,producing,detect,skip,"in-house careers site, handled by scrape_custom",digital
 Codere Online,Operator,yes,2,producing,detect,skip,"HiringRoom (codere + codereargentina), handled by scrape_custom",digital
@@ -113,21 +115,20 @@ Continent 8,Infrastructure,yes,6,producing,detect,,,digital
 Dabble,Sports/Prediction,yes,2,producing,detect,,From LinkedIn follows,digital
 Derivco,Operator,yes,10,producing,detect,,From LinkedIn follows,digital
 Digitain,Supplier - Platform,yes,70,producing,detect,bamboohr:digitainsoftware,BambooHR,digital
-DraftKings,Operator - Tier 1,yes,56,producing,greenhouse (likely),https://draftkings.wd1.myworkdayjobs.com/DraftKings,,digital
 Easygo,Operator,yes,21,producing,detect,,From LinkedIn follows,digital
 Eeze,Supplier - Content,yes,7,producing,teamtailor,teamtailor:careers.eeze.com,Teamtailor on a custom domain at careers.eeze.com. He rates the roles that come up here,digital
-Entain,Operator - Tier 1,yes,253,producing,detect,,"Ladbrokes, Coral, bwin, partypoker",digital
+Entain,Operator - Tier 1,yes,252,producing,detect,,"Ladbrokes, Coral, bwin, partypoker",digital
 EvenBet Gaming,Supplier - Content,yes,7,producing,detect,skip,"own site, handled by scrape_custom",digital
 EveryMatrix,Supplier - Platform,yes,21,producing,detect,,,digital
 evoke plc,Operator - Tier 1,yes,1,producing,detect,bamboohr:888spectate,"888, William Hill, Mr Green",digital
 Evolution,Supplier - Live/RNG,yes,263,producing,smartrecruiters (likely),,,digital
 Evoplay,Supplier - Content,yes,3,producing,detect,greenhouse:evoplaygames,"Greenhouse, EU-hosted board",digital
 Exacta Solutions,Recruitment agency,yes,18,producing,detect,skip,"Malta-based; WordPress vacancies board, handled by scrape_custom",digital
-Fanatics Betting & Gaming,Operator - US,yes,99,producing,detect,greenhouse:fanaticsfbg,,digital
+Fanatics Betting & Gaming,Operator - US,yes,98,producing,detect,greenhouse:fanaticsfbg,,digital
 FanDuel,Operator - Tier 1,yes,111,producing,greenhouse (verified),greenhouse:fanduel,Flutter US - already live in app,digital
 FIRST.bet,Operator,yes,6,producing,detect,bamboohr:coretech,BambooHR at coretech.bamboohr.com,digital
-Flutter Group (corporate),Operator - Tier 1,yes,31,producing,detect,https://flutterbe.wd3.myworkdayjobs.com/Group_External,Flutter plc group functions; third Workday tenant alongside FlutterInt and FlutterUKI,digital
-"Flutter International (PokerStars, Betfair Int, Adjarabet)",Operator - Tier 1,yes,60,producing,workday (likely),https://flutterbe.wd3.myworkdayjobs.com/FlutterInt_External,Workday tenant covering the group brands. Group roles; brands below listed separately,digital
+Flutter Group (corporate),Operator - Tier 1,yes,27,producing,detect,https://flutterbe.wd3.myworkdayjobs.com/Group_External,Flutter plc group functions; third Workday tenant alongside FlutterInt and FlutterUKI,digital
+"Flutter International (PokerStars, Betfair Int, Adjarabet)",Operator - Tier 1,yes,65,producing,workday (likely),https://flutterbe.wd3.myworkdayjobs.com/FlutterInt_External,Workday tenant covering the group brands. Group roles; brands below listed separately,digital
 Gamdom,Operator,yes,8,producing,detect,,From LinkedIn follows,digital
 Gaming Innovation Group,Supplier - Content,yes,17,producing,detect,pinpoint:gig,Pinpoint ATS at gig.pinpointhq.com,digital
 Genius Sports,Sports data,yes,32,producing,greenhouse (likely),,,digital
@@ -135,7 +136,7 @@ Gentoo Media (ex-GiG),Affiliate / Media,yes,4,producing,detect,,"Former GiG medi
 Greentube (Novomatic),Supplier - Content,yes,2,producing,detect,skip,careers.greentube.com - handled by scrape_custom,digital
 Hacksaw Gaming,Supplier - Content,yes,16,producing,detect,bamboohr:hacksawoperations,BambooHR,digital
 Hard Rock Digital,Operator - US,yes,31,producing,greenhouse (likely),,,digital
-High 5 Games,Supplier - Content,yes,14,producing,detect,bamboohr:high5games,BambooHR,digital
+High 5 Games,Supplier - Content,yes,16,producing,detect,bamboohr:high5games,BambooHR,digital
 Hub88,Supplier - Platform,yes,5,producing,detect,skip,"Server-rendered careers page at hub88.io/careers/, handled by scrape_custom with slug titles. Yolo Group B2B aggregator arm, Malta-registered. The only part of the Yolo group with a findable board - the B2C brands (Bitcasino, Sportsbet.io) still have none",digital
 Huddle,Supplier - Content,yes,5,producing,detect,skip,"Careers page at huddle.tech/careers/ with roles at /careers/{slug}/, handled by scrape_custom. Their /wp-json/ HANGS - the wordpress fetcher burned 511s on ten post types while the site itself was fine. NOT apply.workable.com/huddle, which is a different Huddle",digital
 iBet Group,Operator,yes,1,producing,detect,bamboohr:igroup,BambooHR,digital
@@ -168,7 +169,6 @@ Novig,Operator - Prediction,yes,10,producing,greenhouse,,Sports prediction marke
 NSUS Group,Operator,yes,4,producing,detect,skip,"Listing is SERVER-RENDERED at nsusgroup.applytojobs.ca - title in the anchor, then a sibling div.text-xs reading ""{Location} . {type} . {date}"", so location AND posting date both parse. Job links are /{department}/{id} so matched by url_pattern. Was WRONGLY parked as ""Humi unsupported""",digital
 NuxGame,Supplier - Platform,yes,8,producing,detect,skip,"Listing is SERVER-RENDERED at careers.nuxgame.com - title in the anchor, location in a sibling div.tw-text-neutral-dark-80. Handled by scrape_custom with loc_class. Was WRONGLY parked as ""PeopleForce unsupported"" - that is only the apply platform. Same markup as SoftConstruct",digital
 Oddin.gg,Sports/Prediction,yes,29,producing,detect,,"Lever at jobs.lever.co/oddin. NOT a false match despite appearances — the esports traders and Dota 2 players in Prague and Lima are unmistakably theirs. It is a GROUP BOARD: the AI research roles on it are tagged Valka.ai and Realms Group, sister companies sharing one Lever account. Expect ~5 of 20 roles to be non-gaming AI research",digital
-OLG,Lottery,yes,8,producing,detect,https://olg.wd3.myworkdayjobs.com/en-US/Careers,Workday. Ontario lottery and gaming,digital
 OlyBet Group,Operator,yes,23,producing,detect,csod:olympic|1,"Cornerstone OnDemand at olympic.csod.com. React shell, but csod.context in the page HTML carries BOTH the Bearer token and the regional API host (eu-fra.api.csod.com), so the fetcher lifts them fresh each run - the token is anonymous and expires after 2 hours. One POST to rec-job-search/external/jobs with pageSize 9999, no paging",digital
 OpenBet,Supplier - Sportsbook,yes,5,producing,detect,workable:openbet-1,"Workable, note the -1 suffix",digital
 Over99,Operator,yes,12,producing,detect,teamtailor:hiring.over99.com,"Teamtailor on custom domain. Berlin, crypto and web3",digital
@@ -210,11 +210,11 @@ TalentBet,Recruitment agency,yes,35,producing,detect,skip,"WordPress jobs board,
 Talentgrator,Recruitment agency,yes,5,producing,detect,workable:talentgratorjobs,Workable. Agency,digital
 The Lottery Corporation,Lottery - Australia,yes,4,producing,detect,oracle:fa-exnj-saasfaprod1.fa.ocs.oraclecloud.com|TLC-Careers,Oracle HCM,digital
 The Multiple Group,Supplier - Platform,yes,1,producing,detect,bamboohr:multiplegroup,BambooHR,digital
-The Rank Group plc,Operator,yes,174,producing,detect,dayforce:rankgroup|CANDIDATEPORTAL|en-GB,Dayforce HCM candidate portal,land-based
+The Rank Group plc,Operator,yes,173,producing,detect,dayforce:rankgroup|CANDIDATEPORTAL|en-GB,Dayforce HCM candidate portal,land-based
 Tipico,Operator - Tier 1,yes,184,producing,detect,,,digital
 UK Tote Group,Racing,yes,1,producing,detect,talos:f08b3d92-b104-43d5-bb6e-266542f8affa|careers.uktotegroup.com,"Talos360. Public JSON API, no auth: POST api-careers-sites.talos360.com/api/careerssite/vacancies/search with careersSiteObfuscatedId",digital
 Upgaming,Supplier - Content,yes,8,producing,detect,skip,"lifeat.upgaming.com/career/all, ~9 roles, handled by scrape_custom with slug titles. Config not yet verified against the live page - the run log will confirm",digital
-Van Kaizen,Recruitment agency,yes,92,producing,detect,skip,bespoke scraper in collector.py,digital
+Van Kaizen,Recruitment agency,yes,91,producing,detect,skip,bespoke scraper in collector.py,digital
 Veikkaus (incl. Fennica Gaming),Lottery,yes,4,producing,detect,oracle:fa-exdl-saasfaprod1.fa.ocs.oraclecloud.com|CX_2,Oracle HCM Cloud,digital
 VGW,Operator,yes,1,producing,detect,,From LinkedIn follows,digital
 Videoslots,Operator,yes,12,producing,detect,bamboohr:videoslots,BambooHR,digital
