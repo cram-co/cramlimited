@@ -1,4 +1,4 @@
-role-radar collector run: 2026-12-16T01:59:52.307483+00:00
+role-radar collector run: 2026-12-16T16:49:41.497448+00:00
 ============================================================
 
       ashby WA.Technology: HTTP 404
@@ -43,7 +43,7 @@ Amelco UK Ltd: 2 roles (smartrecruiters)
 OPAP: 0 roles (successfactors)
 Crae Group: 0 roles (teamtailor)
       wordpress jobs.888.com: no job post type found among 15 tried
-888: 0 roles (wordpress)  [21s]
+888: 0 roles (wordpress)
       wordpress catenamedia.com: no job post type found among 14 tried
 Catena Media: 0 roles (wordpress)
       wordpress careers.inseinc.com: ConnectTimeout on job-listings, host unreachable — skipping the remaining types
@@ -73,10 +73,6 @@ Betway Africa: 0 roles (workday)
       workday myhcm/digioutsource: cxs 'digioutsource' -> HTTP 429
       workday myhcm/digioutsource: cxs 'digioutsource' -> HTTP 429
 DigiOutsource: 0 roles (workday)
-      workday groupefdj/FDJ-UNITED: cxs 'groupefdj' -> HTTP 429
-      workday groupefdj/FDJ-UNITED: cxs 'fdj-united' -> HTTP 429
-      workday groupefdj/FDJ-UNITED: cxs 'FDJ-UNITED' -> HTTP 422
-FDJ United: 29 roles (workday)
       workday flutterbe/FlutterUKI_External: cxs 'flutterbe' -> HTTP 429
       workday flutterbe/FlutterUKI_External: cxs 'flutteruki_external' -> HTTP 429
       workday flutterbe/FlutterUKI_External: cxs 'FlutterUKI_External' -> HTTP 429
@@ -101,6 +97,10 @@ MERKUR Casino UK: 0 roles (workday)
       workday olg/Careers: cxs 'careers' -> HTTP 429
       workday olg/Careers: cxs 'Careers' -> HTTP 429
 OLG: 0 roles (workday)
+      workday sglottery/ScientificGamesExternalCareers: cxs 'sglottery' -> HTTP 429
+      workday sglottery/ScientificGamesExternalCareers: cxs 'scientificgamesexternalcareers' -> HTTP 429
+      workday sglottery/ScientificGamesExternalCareers: cxs 'ScientificGamesExternalCareers' -> HTTP 429
+SCIENTIFIC GAMES: 0 roles (workday)
       workday sisal/sisalcorp: cxs 'sisal' -> HTTP 429
       workday sisal/sisalcorp: cxs 'sisalcorp' -> HTTP 429
       workday sisal/sisalcorp: cxs 'sisalcorp' -> HTTP 429
@@ -110,40 +110,40 @@ Sisal: 0 roles (workday)
       workday myhcm/Betway: cxs 'Betway' -> HTTP 429
 Super Group (Betway, Jackpot City, Spin): 0 roles (workday)
 3 Oaks Gaming: 3 roles (workable)
-Alea: 3 roles (teamtailor)
-Allwyn UK: 19 roles (workable)
+Alea: 5 roles (teamtailor)
+Allwyn UK: 18 roles (workable)
 Altenar: 8 roles (bamboohr)
-      sfcsb jobs.amusnet.com: board reports 18 jobs
+      sfcsb jobs.amusnet.com: board reports 19 jobs
       sfcsb jobs.amusnet.com: table columns not matched, using link parse (7/10 locations recovered from urls)
       sfcsb jobs.amusnet.com: 10 roles
-      sfcsb jobs.amusnet.com: board reports 25 jobs
-      sfcsb jobs.amusnet.com: table columns not matched, using link parse (8/10 locations recovered from urls)
-      sfcsb jobs.amusnet.com: 10 roles
+      sfcsb jobs.amusnet.com: board reports 26 jobs
+      sfcsb jobs.amusnet.com: table columns not matched, using link parse (7/10 locations recovered from urls)
+      sfcsb jobs.amusnet.com: 11 roles
       sfcsb jobs.amusnet.com: 15 roles across 2 brands
 Amusnet: 15 roles (sfcsb)
 ARB Interactive: 6 roles (ashby)
-      jobvite pragmaticplay: 107 roles across 2 listings
-ARRISE: 107 roles (jobvite)
+      jobvite pragmaticplay: 109 roles across 2 listings
+ARRISE: 109 roles (jobvite)
 B2Spin Limited: 15 roles (ashby)
 B2Tech: 11 roles (teamtailor)
-bet365: 69 roles (smartrecruiters)
-Betclic (Banijay Gaming): 69 roles (breezy)
+bet365: 64 roles (smartrecruiters)
+Betclic (Banijay Gaming): 70 roles (breezy)
       talos 38ed147c: 1 roles
 Betfred: 1 roles (talos)
 BetMakers Technology Group: 3 roles (rippling)
-betr: 7 roles (lever)
-Betsson Group: 72 roles (greenhouse)
+betr: 6 roles (lever)
+Betsson Group: 71 roles (greenhouse)
 Betstarters: 3 roles (bamboohr)
-Betty: 33 roles (greenhouse)
-BetVictor (BVGroup): 4 roles (hibob)
+Betty: 32 roles (greenhouse)
+BetVictor (BVGroup): 5 roles (hibob)
 BetWarrior: 4 roles (bamboohr)
-Boyd Gaming: 800 roles (smartrecruiters)
+Boyd Gaming: 801 roles (smartrecruiters)
 BoyleSports: 21 roles (teamtailor)
 Bragg Gaming: 6 roles (workday)
-      sfcsb careers.brightstarlottery.com: board reports 101 jobs
-      sfcsb careers.brightstarlottery.com: table columns not matched, using link parse (21/25 locations recovered from urls)
-      sfcsb careers.brightstarlottery.com: 101 roles
-Brightstar Lottery: 101 roles (sfcsb)
+      sfcsb careers.brightstarlottery.com: board reports 100 jobs
+      sfcsb careers.brightstarlottery.com: table columns not matched, using link parse (22/25 locations recovered from urls)
+      sfcsb careers.brightstarlottery.com: 100 roles
+Brightstar Lottery: 100 roles (sfcsb)
 Bullfinch Recruitment: 42 roles (breezy)
 Caesars Entertainment: 1245 roles (oracle)
 Caliente: 0 roles (bamboohr)
@@ -152,20 +152,24 @@ ComeOn Group: 9 roles (workable)
 Continent 8: 6 roles (bamboohr)
 Dabble: 1 roles (teamtailor)
 Derivco: 11 roles (bamboohr)
-Digitain: 69 roles (bamboohr)
+Digitain: 70 roles (bamboohr)
       workday draftkings/DraftKings: cxs 'draftkings' -> HTTP 429
       workday draftkings/DraftKings: cxs 'draftkings' -> HTTP 429
       workday draftkings/DraftKings: cxs 'DraftKings' -> HTTP 429
 DraftKings: 0 roles (workday)
-Easygo: 17 roles (greenhouse)
+Easygo: 15 roles (greenhouse)
 Eeze: 9 roles (teamtailor)
-Entain: 250 roles (smartrecruiters)
+Entain: 247 roles (smartrecruiters)
 EveryMatrix: 21 roles (teamtailor)
 evoke plc: 1 roles (bamboohr)
-Evolution: 281 roles (smartrecruiters)
+Evolution: 276 roles (smartrecruiters)
 Evoplay: 3 roles (greenhouse)
-Fanatics Betting & Gaming: 93 roles (greenhouse)
-FanDuel: 113 roles (greenhouse)
+Fanatics Betting & Gaming: 91 roles (greenhouse)
+FanDuel: 111 roles (greenhouse)
+      workday groupefdj/FDJ-UNITED: cxs 'groupefdj' -> HTTP 429
+      workday groupefdj/FDJ-UNITED: cxs 'fdj-united' -> HTTP 429
+      workday groupefdj/FDJ-UNITED: cxs 'FDJ-UNITED' -> HTTP 429
+FDJ United: 0 roles (workday)
 FIRST.bet: 6 roles (bamboohr)
       workday flutterbe/Group_External: cxs 'flutterbe' -> HTTP 429
       workday flutterbe/Group_External: cxs 'group_external' -> HTTP 429
@@ -177,24 +181,24 @@ Flutter Group (corporate): 0 roles (workday)
 Flutter International (PokerStars, Betfair Int, Adjarabet): 0 roles (workday)
 Gamdom: 8 roles (teamtailor)
 Gaming Innovation Group: 17 roles (pinpoint)
-Genius Sports: 32 roles (greenhouse)
+Genius Sports: 28 roles (greenhouse)
 Gentoo Media (ex-GiG): 3 roles (teamtailor)
 Hacksaw Gaming: 17 roles (bamboohr)
 Hard Rock Digital: 31 roles (recruitee)
 High 5 Games: 17 roles (bamboohr)
 iBet Group: 1 roles (bamboohr)
-iGamingHunt: 9 roles (ashby)
-      sfcsb jobs.igt.com: board reports 171 jobs
-      sfcsb jobs.igt.com: 167 roles
-IGT: 167 roles (sfcsb)
+iGamingHunt: 10 roles (ashby)
+      sfcsb jobs.igt.com: board reports 168 jobs
+      sfcsb jobs.igt.com: 168 roles
+IGT: 168 roles (sfcsb)
 Intralot: 39 roles (recruitee)
 iTalent PLUS: 14 roles (teamtailor)
-Jackpot.com: 6 roles (greenhouse)
+Jackpot.com: 5 roles (greenhouse)
 Kalshi: 28 roles (greenhouse)
-Kerma Games: 8 roles (greenhouse)
+Kerma Games: 9 roles (greenhouse)
 Kindred Group: 4 roles (ashby)
 KingMakers: 1 roles (workable)
-LCKY Group (ex-Glitnor): 4 roles (teamtailor)
+LCKY Group (ex-Glitnor): 5 roles (teamtailor)
 LeoVegas Group: 45 roles (ashby)
 LiveScore Group: 10 roles (greenhouse)
 Lottoland: 1 roles (greenhouse)
@@ -202,43 +206,39 @@ Lottoland: 1 roles (greenhouse)
 Luckia: 40 roles (sfcsb)
       zoho maxbet.zohorecruit.eu: 60 roles
 MaxBet: 60 roles (zoho)
-Midnite: 19 roles (ashby)
+Midnite: 18 roles (ashby)
 MiFinity: 4 roles (bamboohr)
 MrQ: 6 roles (teamtailor)
 Neds: 3 roles (workable)
 Novibet: 4 roles (workable)
 Novig: 10 roles (ashby)
-Oddin.gg: 28 roles (lever)
-      csod olympic: 33 roles
-OlyBet Group: 33 roles (csod)
+Oddin.gg: 27 roles (lever)
+      csod olympic: 32 roles
+OlyBet Group: 32 roles (csod)
 OpenBet: 5 roles (workable)
 Over99: 11 roles (teamtailor)
-Parimatch: 13 roles (teamtailor)
-Patrianna: 26 roles (ashby)
-PawaPay: 4 roles (greenhouse)
+Parimatch: 12 roles (teamtailor)
+Patrianna: 24 roles (ashby)
+PawaPay: 3 roles (greenhouse)
 PENN Interactive: 23 roles (greenhouse)
       orangehrm pinnacle: 9 roles
 Pinnacle: 9 roles (orangehrm)
 Playnetic: 5 roles (teamtailor)
 Playson: 21 roles (ashby)
-Playtech: 96 roles (smartrecruiters)
+Playtech: 97 roles (smartrecruiters)
 Polymarket: 26 roles (ashby)
 Pragmatic Play: 4 roles (teamtailor)
 PressEnter Group: 2 roles (bamboohr)
 PrizePicks: 20 roles (greenhouse)
-Push Gaming: 11 roles (teamtailor)
-Racing Post / Spotlight Sports: 13 roles (workable)
+Push Gaming: 9 roles (teamtailor)
+Racing Post / Spotlight Sports: 12 roles (workable)
 Relax Gaming: 6 roles (teamtailor)
 Rhino Entertainment: 4 roles (workable)
 RubyPlay: 7 roles (pinpoint)
 Rush Street Interactive: 18 roles (greenhouse)
-      workday sglottery/ScientificGamesExternalCareers: cxs 'sglottery' -> HTTP 429
-      workday sglottery/ScientificGamesExternalCareers: cxs 'scientificgamesexternalcareers' -> HTTP 429
-      workday sglottery/ScientificGamesExternalCareers: cxs 'ScientificGamesExternalCareers' -> HTTP 429
-SCIENTIFIC GAMES: 0 roles (workday)
 Silverspin: 2 roles (teamtailor)
 SkillOnNet: 21 roles (teamtailor)
-Soft2Bet: 32 roles (greenhouse)
+Soft2Bet: 33 roles (greenhouse)
 SoftSwiss: 21 roles (teamtailor)
 Sportradar: 119 roles (smartrecruiters)
 SportyBet / Sporty Group: 35 roles (greenhouse)
@@ -248,22 +248,22 @@ SPRIBE: 3 roles (hurma)
 Stake (Easygo): 5 roles (breezy)
 Stats Perform: 11 roles (teamtailor)
 Superbet: 1 roles (greenhouse)
-Talentgrator: 5 roles (workable)
+Talentgrator: 7 roles (workable)
 The Lottery Corporation: 4 roles (oracle)
 The Multiple Group: 1 roles (bamboohr)
       dayforce rankgroup: CSRF token via cookie __Host-next-auth.csrf-token (64 chars)
       dayforce rankgroup: site config {'clientNamespace': 'rankgroup', 'jobBoardCode': 'candidateportal', 'cultureCode': 'en-GB', 'jobBoardId': 1, '_buildId': 'z5HSZe_QSNrimhspaGT_x'}
       dayforce rankgroup: credential-ish fields on portal {'GOOGLE_API_KEY': 'AIzaSy...39 chars', 'PENDO_API_KEY': '3bc007...36 chars', 'clientId': '83365', 'apiKey': '77zhgj...14 chars', 'cookie-description-pin-unauth': 'This c...84 chars'}
-      dayforce rankgroup: 166 roles
-The Rank Group plc: 166 roles (dayforce)
-Tipico: 186 roles (smartrecruiters)
+      dayforce rankgroup: 158 roles
+The Rank Group plc: 158 roles (dayforce)
+Tipico: 184 roles (smartrecruiters)
       talos f08b3d92: 1 roles
 UK Tote Group: 1 roles (talos)
 Veikkaus (incl. Fennica Gaming): 4 roles (oracle)
 VGW: 1 roles (greenhouse)
-Videoslots: 13 roles (bamboohr)
+Videoslots: 12 roles (bamboohr)
 White Hat Gaming: 2 roles (rippling)
-Wicked Games: 8 roles (bamboohr)
+Wicked Games: 7 roles (bamboohr)
 Wildz Group: 1 roles (teamtailor)
 Winna.com: 5 roles (teamtailor)
 Wiztech: 2 roles (bamboohr)
@@ -275,24 +275,6 @@ ZEAL Network: 21 roles (ashby)
       Fortuna: 1 script bundle(s) referenced, checking 4
       Fortuna: API-looking URLs in bundle:
          https://app-azeun-p-hr-easyapply-be.azurewebsites.net
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/jobs: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Jobs: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/vacancies: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Vacancies: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/positions: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/JobOffers: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/joboffers: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/v1/jobs: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/adverts: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Job/GetAll: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Job/List: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/JobAds: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/jobads: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/publication: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/publications: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/offers: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Recruitment/Jobs: 200 but text/html (not json)
-      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/job/search: 200 but text/html (not json)
       https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/jobs: HTTP 500
       https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Jobs: HTTP 500
       https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/vacancies: HTTP 500
@@ -311,6 +293,24 @@ ZEAL Network: 21 roles (ashby)
       https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/offers: HTTP 500
       https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Recruitment/Jobs: HTTP 500
       https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/job/search: HTTP 500
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/jobs: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Jobs: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/vacancies: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Vacancies: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/positions: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/JobOffers: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/joboffers: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/v1/jobs: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/adverts: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Job/GetAll: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Job/List: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/JobAds: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/jobads: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/publication: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/publications: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/offers: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Recruitment/Jobs: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/job/search: 200 but text/html (not json)
 Fortuna Entertainment Group: 0 roles (agency board)  <-- CHECK: returned nothing
       Codere Online: 0 script bundle(s) referenced, checking 4
       Codere Online: no API URLs found in bundle
@@ -380,14 +380,42 @@ Exacta Solutions: 18 roles (agency board)
       json-ld https://www.talentbet.com/jobs/vietnamese-speaking-game-presenter-hosting-73f20: 1 JobPosting blocks  <-- USABLE
    TalentBet: sitemap + JSON-LD -> 35
 TalentBet: 35 roles (agency board)
-      json-ld https://igamingrecruitment.io/jobs/: error (ConnectionError)
-      json-ld https://igamingrecruitment.io/jobs/page/2/: error (ConnectionError)
-      json-ld https://igamingrecruitment.io/vacancies/: error (ConnectionError)
-      iGaming Recruitment: shell error (ConnectionError)
-      iGaming Recruitment https://igamingrecruitment.io/jobs/: error (ConnectionError)
-      iGaming Recruitment https://igamingrecruitment.io/jobs/page/2/: error (ConnectionError)
-      iGaming Recruitment https://igamingrecruitment.io/vacancies/: error (ConnectionError)
-iGaming Recruitment: 0 roles (agency board)  <-- CHECK: returned nothing
+      json-ld https://igamingrecruitment.io/vacancies/: HTTP 404
+      sitemap https://igamingrecruitment.io: 81 job URLs
+      json-ld https://igamingrecruitment.io/jobs/social-media-manager-gibraltar/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/sales-manager-europe/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/product-manager-kyc/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/product-owner-kyc/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/senior-account-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/head-of-finance/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/affiliate-influencer-account-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/affiliate-manager-gibraltar/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/product-manager-integrations/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/sportsbook-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/api-backend-developer-sports-data/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/back-end-engineer-trading-systems/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/noc-team-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/head-of-marketing-compliance/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/head-of-complaints-experience-recovery/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/head-of-payments/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/platform-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/product-manager-payments/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/customer-service-representative-spanish-speaking/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/customer-service-representative-turkish-speaking/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/casino-operations-executive/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/project-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/digital-content-campaign-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/training-specialist/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/senior-casino-commercial-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/head-of-crm/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/account-manager-gibraltar-remote/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/sales-account-manager-b2b-igaming/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/treasury-manager/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/communication-channels-expert/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/content-specialist/: 1 JobPosting blocks  <-- USABLE
+      json-ld https://igamingrecruitment.io/jobs/people-office-coordinator/: 1 JobPosting blocks  <-- USABLE
+   iGaming Recruitment: sitemap + JSON-LD -> 32
+iGaming Recruitment: 32 roles (agency board)
       sitemap https://www.blip.pt: 6 job URLs
       json-ld https://www.blip.pt/jobs/jr141967/senior-database-administrator/: 1 JobPosting blocks  <-- USABLE
       json-ld https://www.blip.pt/jobs/jr140943/senior-database-engineer/: 1 JobPosting blocks  <-- USABLE
@@ -405,12 +433,9 @@ Blip.pt: 5 roles (agency board)
    Legend: first-element titles -> 20
    Legend: link parse -> 20
 Legend: 20 roles (agency board)
-      json-ld https://huddle.tech/careers/: error (ConnectTimeout)
-      json-ld https://huddle.tech/careers: error (ConnectTimeout)
-      Huddle: shell error (ConnectTimeout)
-      Huddle https://huddle.tech/careers/: error (ConnectTimeout)
-      Huddle https://huddle.tech/careers: error (ConnectTimeout)
-Huddle: 0 roles (agency board)  <-- CHECK: returned nothing
+      sitemap https://huddle.tech: 6 job URLs
+   Huddle: sitemap preferred -> 5 roles (listing is client-rendered)
+Huddle: 5 roles (agency board)
       json-ld https://bgaming.com/careers: HTTP 403
       BGaming: 43 script bundle(s) referenced, checking 11
       BGaming: no API URLs found in bundle
@@ -492,13 +517,12 @@ NSUS Group: 4 roles (agency board)
 SkyCity Entertainment Group: 27 roles (agency board)
       json-ld https://careers.star.com.au/en/search: HTTP 404
       json-ld https://careers.star.com.au/en: HTTP 404
-      The Star Entertainment Group: 2 script bundle(s) referenced, checking 4
-      The Star Entertainment Group: no API URLs found in bundle
+      The Star Entertainment Group: shell HTTP 202
       The Star Entertainment Group https://careers.star.com.au/en/search: HTTP 202
-      The Star Entertainment Group https://careers.star.com.au/en: HTTP 202
+      The Star Entertainment Group https://careers.star.com.au/en: HTTP 404
       The Star Entertainment Group https://careers.star.com.au/: HTTP 202
 The Star Entertainment Group: 0 roles (agency board)  <-- CHECK: returned nothing
-      KamaGames: 6 script bundle(s) referenced, checking 4
+      KamaGames: 4 script bundle(s) referenced, checking 4
       KamaGames: API-looking URLs in bundle:
          http://imakewebthings.com/waypoints/api/context
          http://imakewebthings.com/waypoints/api/context-destroy
@@ -523,7 +547,7 @@ The Star Entertainment Group: 0 roles (agency board)  <-- CHECK: returned nothin
          https://stackoverflow.com/questions/9951045/pinterest-api-documentation
          https://www.reddit.com/dev/api
          https://www.reddit.com/dev/api/
-      KamaGames https://www.kamagames.com/careers: 200, 76773 bytes, 0 '/vacancy' refs
+      KamaGames https://www.kamagames.com/careers: 200, 73404 bytes, 0 '/vacancy' refs
          link shapes present: /images/* x13, /kamagames x4, /dist/* x2, /about_us x2, /games x2, /pokerist x2, /blackjackist x2, /slots x2, /video_poker x2, /roulettist x2, /baccarist x2, /setpoker x2
 KamaGames: 0 roles (agency board)  <-- CHECK: returned nothing
       SoftConstruct: shell HTTP 403
@@ -564,14 +588,14 @@ Games Global: 0 roles (agency board)  <-- CHECK: returned nothing
 Play'n GO: 0 roles (agency board)  <-- CHECK: returned nothing
       json-ld https://evenbetgaming.com/vacancies/: HTTP 404
       json-ld https://evenbetgaming.com/vacancies: HTTP 404
-      sitemap https://evenbetgaming.com: 7 job URLs
+      sitemap https://evenbetgaming.com: 6 job URLs
       EvenBet Gaming: no JSON-LD after 4 pages, skipping the rest
       EvenBet Gaming: 13 script bundle(s) referenced, checking 6
       EvenBet Gaming: no API URLs found in bundle
       EvenBet Gaming https://evenbetgaming.com/vacancies/: HTTP 404
       EvenBet Gaming https://evenbetgaming.com/vacancies: HTTP 404
-   EvenBet Gaming: sitemap slugs -> 7 (unverified, may include closed roles)
-EvenBet Gaming: 7 roles (agency board)
+   EvenBet Gaming: sitemap slugs -> 6 (unverified, may include closed roles)
+EvenBet Gaming: 6 roles (agency board)
       json-ld https://career.nolimitcity.com/career/: HTTP 403
       Nolimit City®: 4 script bundle(s) referenced, checking 4
       Nolimit City®: no API URLs found in bundle
@@ -580,7 +604,7 @@ EvenBet Gaming: 7 roles (agency board)
 Nolimit City®: 44 roles (agency board)
       json-ld https://arrise.com/jobs: HTTP 404
       json-ld https://arrise.com/en/careers: HTTP 404
-      sitemap https://arrise.com: 139 job URLs
+      sitemap https://arrise.com: 144 job URLs
       json-ld https://arrise.com/job/job-senior-ui-ux-designer-5475/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-ui-ux-designer-5491/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-country-manager-nordics-5452/: 1 JobPosting blocks  <-- USABLE
@@ -591,7 +615,6 @@ Nolimit City®: 44 roles (agency board)
       json-ld https://arrise.com/job/job-senior-legal-counsel-employment-and-privacy-6701/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-legal-counsel-employment-and-privacy-7058/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-senior-mathematician-7281/: 1 JobPosting blocks  <-- USABLE
-      json-ld https://arrise.com/job/job-full-stack-engineer-7370/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-graphic-designer-7404/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-mlops-engineer-7414/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-data-scientist-computer-vision-7545/: 1 JobPosting blocks  <-- USABLE
@@ -606,8 +629,8 @@ Nolimit City®: 44 roles (agency board)
       json-ld https://arrise.com/job/job-head-of-operations-7598c1/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-head-of-operations-7598c2/: 1 JobPosting blocks  <-- USABLE
       json-ld https://arrise.com/job/job-head-of-vip-7742/: 1 JobPosting blocks  <-- USABLE
-   ARRISE (global): sitemap + JSON-LD -> 25
-ARRISE (global): 25 roles (agency board)
+   ARRISE (global): sitemap + JSON-LD -> 24
+ARRISE (global): 24 roles (agency board)
       Apercon: 23 script bundle(s) referenced, checking 7
       Apercon: API-looking URLs in bundle:
          https://www.youtube.com/iframe_api
@@ -619,39 +642,38 @@ Apercon: 30 roles (agency board)
       Allwyn: shell HTTP 404
       Allwyn https://www.allwyn.co.uk/job-board: 200, 55738 bytes, 0 '/allwyn/' refs
          link shapes present: /686b4b6563b5a93062da3264/* x4, /about x3, /reporting x3, /careers x3, /npm/* x2, /governance x2, /how-we-operate x2, /social-value x2, /participant-protection x2, /contact x2, /career-benefits x2, /lenis@1.3.4/* x1
-   Allwyn: link parse -> 19
-Allwyn: 19 roles (agency board)
-Tabcorp: 15 roles (agency board)
+   Allwyn: link parse -> 20
+Allwyn: 20 roles (agency board)
+Tabcorp: 14 roles (agency board)
 Sportsbet: 6 roles (agency board)
-Pentasia: 70 roles (agency board)
+Pentasia: 72 roles (agency board)
       BettingJobs https://www.bettingjobs.com/operations-payment/: HTTP 404
-   BettingJobs: sector pages -> 90 roles
-BettingJobs: 90 roles (agency board)
+   BettingJobs: sector pages -> 89 roles
+BettingJobs: 89 roles (agency board)
    Van Kaizen: /roles paged with page -> 93
    Van Kaizen: public API /roles -> 93 roles
       Van Kaizen: stripped a trailing reference from 1 title(s)
 Van Kaizen: 93 roles (agency board)
 
-titles cleaned: 332 trailing references stripped, 31 locations taken from the title
+titles cleaned: 324 trailing references stripped, 31 locations taken from the title
+   carried forward 29 roles for FDJ United (unreachable this run)
    carried forward 1 roles for Caliente (unreachable this run)
-   carried forward 32 roles for iGaming Recruitment (unreachable this run)
-   carried forward 5 roles for Huddle (unreachable this run)
    carried forward 20 roles for DraftKings (unreachable this run)
    carried forward 65 roles for Flutter International (PokerStars, Betfair Int, Adjarabet) (unreachable this run)
    carried forward 27 roles for Flutter Group (corporate) (unreachable this run)
 
-carried 150 roles forward from the previous feed
+carried 142 roles forward from the previous feed
 
-first_seen: 323 roles new since the last run, 5716 carried an existing date
+first_seen: 134 roles new since the last run, 5869 carried an existing date
 
-dropped 45 postings older than 2 years
+dropped 44 postings older than 2 years
 
 dropped 7 physical racing roles (stable, yard, raceday, track)
 
 companies.csv refreshed: 153 returning, 76 not
 
-Feed written: 5987 jobs
+Feed written: 5952 jobs
 Unresolved companies (0): 
 
 ============================================================
-ended 2026-12-16T02:24:15.888793+00:00
+ended 2026-12-16T17:01:38.573905+00:00
