@@ -1,4 +1,4 @@
-role-radar collector run: 2026-12-25T13:16:07.158123+00:00
+role-radar collector run: 2026-12-26T12:37:06.594492+00:00
 ============================================================
 
       ashby WA.Technology: HTTP 404
@@ -45,7 +45,7 @@ Amelco UK Ltd: 2 roles (smartrecruiters)
 OPAP: 0 roles (successfactors)
 Crae Group: 0 roles (teamtailor)
       wordpress jobs.888.com: no job post type found among 15 tried
-888: 0 roles (wordpress)
+888: 0 roles (wordpress)  [20s]
       wordpress catenamedia.com: no job post type found among 14 tried
 Catena Media: 0 roles (wordpress)
       wordpress careers.inseinc.com: ConnectTimeout on job-listings, host unreachable — skipping the remaining types
@@ -55,7 +55,7 @@ PIN-UP Global: 0 roles (wordpress)
       wordpress raketech.com: no job post type found among 14 tried
 Raketech: 0 roles (wordpress)
       wordpress sportserve.co: no job post type found among 14 tried
-Sportserve: 0 roles (wordpress)
+Sportserve: 0 roles (wordpress)  [36s]
       wordpress stakelogic.com: no job post type found among 14 tried
 Stakelogic: 0 roles (wordpress)
 betPawa: 0 roles (workable)
@@ -70,14 +70,15 @@ DigiOutsource: 0 roles (workday)
       workday groupefdj/FDJ-UNITED: cxs 'groupefdj' -> HTTP 429
       workday groupefdj/FDJ-UNITED: cxs 'fdj-united' -> HTTP 429
       workday groupefdj/FDJ-UNITED: cxs 'FDJ-UNITED' -> HTTP 429
-FDJ United: 0 roles (workday)
+      workday groupefdj/FDJ-UNITED: 20 roles (exact multiple of the page size — check it isn't truncated)
+FDJ United: 20 roles (workday)
       workday flutterbe/Group_External: cxs 'flutterbe' -> HTTP 429
       workday flutterbe/Group_External: cxs 'group_external' -> HTTP 429
       workday flutterbe/Group_External: cxs 'Group_External' -> HTTP 429
 Flutter Group (corporate): 0 roles (workday)
       workday flutterbe/FlutterInt_External: cxs 'flutterbe' -> HTTP 429
-      workday flutterbe/FlutterInt_External: cxs 'flutterint_external' -> HTTP 422
-      workday flutterbe/FlutterInt_External: cxs 'FlutterInt_External' -> HTTP 422
+      workday flutterbe/FlutterInt_External: cxs 'flutterint_external' -> HTTP 429
+      workday flutterbe/FlutterInt_External: cxs 'FlutterInt_External' -> HTTP 429
 Flutter International (PokerStars, Betfair Int, Adjarabet): 0 roles (workday)
       workday myhcm/jumpman: cxs 'myhcm' -> HTTP 429
       workday myhcm/jumpman: cxs 'jumpman' -> HTTP 429
@@ -100,7 +101,7 @@ Alea: 5 roles (teamtailor)
 Allwyn UK: 19 roles (workable)
 Altenar: 9 roles (bamboohr)
       sfcsb jobs.amusnet.com: board reports 19 jobs
-      sfcsb jobs.amusnet.com: table columns not matched, using link parse (6/10 locations recovered from urls)
+      sfcsb jobs.amusnet.com: table columns not matched, using link parse (7/10 locations recovered from urls)
       sfcsb jobs.amusnet.com: 10 roles
       sfcsb jobs.amusnet.com: board reports 25 jobs
       sfcsb jobs.amusnet.com: table columns not matched, using link parse (8/10 locations recovered from urls)
@@ -118,7 +119,7 @@ Betclic (Banijay Gaming): 60 roles (breezy)
 Betfred: 1 roles (talos)
       workday betmgminc/BetMGM: cxs 'betmgminc' -> HTTP 429
       workday betmgminc/BetMGM: cxs 'betmgm' -> HTTP 429
-      workday betmgminc/BetMGM: cxs 'BetMGM' -> HTTP 429
+      workday betmgminc/BetMGM: cxs 'BetMGM' -> HTTP 422
 BetMGM: 44 roles (workday)
 betr: 7 roles (lever)
 Betsson Group: 64 roles (greenhouse)
@@ -128,9 +129,9 @@ BetVictor (BVGroup): 5 roles (hibob)
 BetWarrior: 5 roles (bamboohr)
       workday myhcm/Betway_Africa: cxs 'myhcm' -> HTTP 429
       workday myhcm/Betway_Africa: cxs 'betway_africa' -> HTTP 429
-      workday myhcm/Betway_Africa: cxs 'Betway_Africa' -> HTTP 422
-Betway Africa: 33 roles (workday)
-Boyd Gaming: 796 roles (smartrecruiters)
+      workday myhcm/Betway_Africa: cxs 'Betway_Africa' -> HTTP 429
+Betway Africa: 0 roles (workday)
+Boyd Gaming: 797 roles (smartrecruiters)
 BoyleSports: 21 roles (teamtailor)
 Bragg Gaming: 5 roles (workday)
       sfcsb careers.brightstarlottery.com: board reports 97 jobs
@@ -152,7 +153,7 @@ DraftKings: 0 roles (workday)
 Duelbits: 1 roles (bamboohr)
 Easygo: 7 roles (greenhouse)
 Eeze: 7 roles (teamtailor)
-Entain: 277 roles (smartrecruiters)
+Entain: 278 roles (smartrecruiters)
 EveryMatrix: 21 roles (teamtailor)
 evoke plc: 1 roles (bamboohr)
 Evolution: 274 roles (smartrecruiters)
@@ -162,8 +163,8 @@ FanDuel: 102 roles (greenhouse)
 FIRST.bet: 6 roles (bamboohr)
       workday flutterbe/FlutterUKI_External: cxs 'flutterbe' -> HTTP 429
       workday flutterbe/FlutterUKI_External: cxs 'flutteruki_external' -> HTTP 429
-      workday flutterbe/FlutterUKI_External: cxs 'FlutterUKI_External' -> HTTP 429
-Flutter UK & Ireland (Sky Bet, Paddy Power, Betfair, tombola): 0 roles (workday)
+      workday flutterbe/FlutterUKI_External: cxs 'FlutterUKI_External' -> HTTP 422
+Flutter UK & Ireland (Sky Bet, Paddy Power, Betfair, tombola): 5 roles (workday)
 Gamdom: 4 roles (teamtailor)
 Gaming Innovation Group: 14 roles (pinpoint)
 Genius Sports: 30 roles (greenhouse)
@@ -173,9 +174,9 @@ Hard Rock Digital: 33 roles (recruitee)
 High 5 Games: 17 roles (bamboohr)
 iBet Group: 2 roles (bamboohr)
 iGamingHunt: 10 roles (ashby)
-      sfcsb jobs.igt.com: board reports 170 jobs
-      sfcsb jobs.igt.com: 170 roles
-IGT: 170 roles (sfcsb)
+      sfcsb jobs.igt.com: board reports 169 jobs
+      sfcsb jobs.igt.com: 169 roles
+IGT: 169 roles (sfcsb)
 Intralot: 41 roles (recruitee)
 iTalent PLUS: 20 roles (teamtailor)
 Jackpot.com: 3 roles (greenhouse)
@@ -187,8 +188,9 @@ LCKY Group (ex-Glitnor): 5 roles (teamtailor)
 LeoVegas Group: 48 roles (ashby)
       workday lnw/LightWonderExternalCareers: cxs 'lnw' -> HTTP 429
       workday lnw/LightWonderExternalCareers: cxs 'lightwonderexternalcareers' -> HTTP 429
-      workday lnw/LightWonderExternalCareers: cxs 'LightWonderExternalCareers' -> HTTP 429
-Light & Wonder: 143 roles (workday)
+      workday lnw/LightWonderExternalCareers: cxs 'LightWonderExternalCareers' -> HTTP 422
+      workday lnw/LightWonderExternalCareers: 120 roles (exact multiple of the page size — check it isn't truncated)
+Light & Wonder: 120 roles (workday)
 LiveScore Group: 7 roles (greenhouse)
 Lottoland: 1 roles (greenhouse)
       sfcsb jobs.luckiagaminggroup.com: 40 roles
@@ -233,7 +235,10 @@ Relax Gaming: 6 roles (teamtailor)
 Rhino Entertainment: 4 roles (workable)
 RubyPlay: 5 roles (pinpoint)
 Rush Street Interactive: 16 roles (greenhouse)
-SCIENTIFIC GAMES: 68 roles (workday)
+      workday sglottery/ScientificGamesExternalCareers: cxs 'sglottery' -> HTTP 429
+      workday sglottery/ScientificGamesExternalCareers: cxs 'scientificgamesexternalcareers' -> HTTP 429
+      workday sglottery/ScientificGamesExternalCareers: cxs 'ScientificGamesExternalCareers' -> HTTP 429
+SCIENTIFIC GAMES: 0 roles (workday)
 Silverspin: 1 roles (teamtailor)
 SkillOnNet: 21 roles (teamtailor)
 Soft2Bet: 35 roles (greenhouse)
@@ -272,24 +277,6 @@ ZEAL Network: 22 roles (ashby)
       Fortuna: 1 script bundle(s) referenced, checking 4
       Fortuna: API-looking URLs in bundle:
          https://app-azeun-p-hr-easyapply-be.azurewebsites.net
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/jobs: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Jobs: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/vacancies: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Vacancies: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/positions: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/JobOffers: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/joboffers: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/v1/jobs: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/adverts: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Job/GetAll: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Job/List: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/JobAds: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/jobads: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/publication: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/publications: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/offers: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Recruitment/Jobs: HTTP 500
-      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/job/search: HTTP 500
       https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/jobs: 200 but text/html (not json)
       https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Jobs: 200 but text/html (not json)
       https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/vacancies: 200 but text/html (not json)
@@ -308,6 +295,24 @@ ZEAL Network: 22 roles (ashby)
       https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/offers: 200 but text/html (not json)
       https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/Recruitment/Jobs: 200 but text/html (not json)
       https://app-azeun-p-hr-easyapply-fe.azurewebsites.net/api/job/search: 200 but text/html (not json)
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/jobs: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Jobs: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/vacancies: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Vacancies: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/positions: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/JobOffers: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/joboffers: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/v1/jobs: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/adverts: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Job/GetAll: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Job/List: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/JobAds: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/jobads: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/publication: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/publications: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/offers: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/Recruitment/Jobs: HTTP 500
+      https://app-azeun-p-hr-easyapply-be.azurewebsites.net/api/job/search: HTTP 500
 Fortuna Entertainment Group: 0 roles (agency board)  <-- CHECK: returned nothing
       Codere Online: 0 script bundle(s) referenced, checking 4
       Codere Online: no API URLs found in bundle
@@ -512,8 +517,9 @@ NSUS Group: 4 roles (agency board)
 SkyCity Entertainment Group: 22 roles (agency board)
       json-ld https://careers.star.com.au/en/search: HTTP 404
       json-ld https://careers.star.com.au/en: HTTP 404
-      The Star Entertainment Group: shell HTTP 202
-      The Star Entertainment Group https://careers.star.com.au/en/search: HTTP 202
+      The Star Entertainment Group: 2 script bundle(s) referenced, checking 4
+      The Star Entertainment Group: no API URLs found in bundle
+      The Star Entertainment Group https://careers.star.com.au/en/search: HTTP 404
       The Star Entertainment Group https://careers.star.com.au/en: HTTP 202
       The Star Entertainment Group https://careers.star.com.au/: HTTP 202
 The Star Entertainment Group: 0 roles (agency board)  <-- CHECK: returned nothing
@@ -637,7 +643,7 @@ Apercon: 30 roles (agency board)
          link shapes present: /686b4b6563b5a93062da3264/* x4, /about x3, /reporting x3, /careers x3, /npm/* x2, /governance x2, /how-we-operate x2, /social-value x2, /participant-protection x2, /contact x2, /career-benefits x2, /lenis@1.3.4/* x1
    Allwyn: link parse -> 18
 Allwyn: 18 roles (agency board)
-Tabcorp: 6 roles (agency board)
+Tabcorp: 4 roles (agency board)
 Sportsbet: 9 roles (agency board)
 Pentasia: 86 roles (agency board)
       BettingJobs https://www.bettingjobs.com/operations-payment/: HTTP 404
@@ -648,17 +654,17 @@ BettingJobs: 104 roles (agency board)
       Van Kaizen: stripped a trailing reference from 1 title(s)
 Van Kaizen: 97 roles (agency board)
 
-titles cleaned: 322 trailing references stripped, 26 locations taken from the title
+titles cleaned: 321 trailing references stripped, 25 locations taken from the title
+   carried forward 33 roles for Betway Africa (unreachable this run)
+   carried forward 68 roles for SCIENTIFIC GAMES (unreachable this run)
    carried forward 45 roles for MERKUR Casino UK (unreachable this run)
    carried forward 10 roles for OLG (unreachable this run)
    carried forward 49 roles for DraftKings (unreachable this run)
-   carried forward 3 roles for Flutter UK & Ireland (Sky Bet, Paddy Power, Betfair, tombola) (unreachable this run)
    carried forward 1 roles for VGW (unreachable this run)
-   carried forward 5 roles for Winna.com (unreachable this run)
 
-carried 113 roles forward from the previous feed
+carried 206 roles forward from the previous feed
 
-first_seen: 146 roles new since the last run, 6024 carried an existing date
+first_seen: 77 roles new since the last run, 6086 carried an existing date
 
 dropped 44 postings older than 2 years
 
@@ -666,8 +672,8 @@ dropped 5 physical racing roles (stable, yard, raceday, track)
 
 companies.csv refreshed: 154 returning, 75 not
 
-Feed written: 6121 jobs
+Feed written: 6114 jobs
 Unresolved companies (0): 
 
 ============================================================
-ended 2026-12-25T13:44:15.006907+00:00
+ended 2026-12-26T13:06:01.385420+00:00
